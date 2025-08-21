@@ -32,9 +32,5 @@ The database consists of multiple tables including:
 - Modify the database schema as per your organization’s needs.
 - Integrate this database with frontend applications.
 
-## Contribution
-Feel free to fork this repository and contribute improvements via pull requests.
 
-## License
-This project is open-source and available under the **MIT License**.
 
